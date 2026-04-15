@@ -60,7 +60,7 @@ cd HexSoftwares_TicTacToeGame
 3. Run the Python file:
 
 ```bash
-python tic_tac_toe.py
+python Tic_Tac_Toe.py
 ```
 
 ---
@@ -114,8 +114,4 @@ This project demonstrates:
 👉  [https://github.com/Kenna-Maamiyee/HexSoftwares_TicTacToeGame.git]
 ---
 
-If you want, I can also help you:
-
-* create a **LinkedIn post 🔥**
-* add an **AI player 🤖**
-* or convert this into a **GUI app (Tkinter)**
+ 
